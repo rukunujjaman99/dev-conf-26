@@ -329,3 +329,243 @@ margin-top: 50px;
      color:#fff;
      background: #2563EB;
 }
+
+/* footer  css*/
+
+.footer{
+
+    background:#0F172A;
+
+    padding:90px 0 30px;
+
+    color:#CBD5E1;
+}
+
+
+
+.footer-grid{
+
+    display:grid;
+
+    grid-template-columns:2fr 1fr 1fr 1.5fr;
+
+    gap:50px;
+
+    padding-bottom:60px;
+
+    border-bottom:1px solid rgba(255,255,255,.08);
+}
+
+
+
+.footer-logo{
+
+    display:inline-block;
+
+    color:#fff;
+
+    font-size:34px;
+
+    font-weight:800;
+
+    margin-bottom:20px;
+
+    text-decoration:none;
+}
+
+.footer-logo span{
+
+    color:#3B82F6;
+}
+
+.footer-widget p{
+
+    line-height:1.9;
+
+    margin-bottom:30px;
+
+    color:#CBD5E1;
+}
+
+
+
+.footer-widget h4{
+
+    color:#fff;
+
+    margin-bottom:25px;
+
+    font-size:20px;
+
+    font-weight:700;
+}
+
+.footer-widget ul{
+
+    list-style:none;
+
+    padding:0;
+
+    margin:0;
+}
+
+.footer-widget ul li{
+
+    margin-bottom:16px;
+
+    display:flex;
+
+    gap:12px;
+
+    align-items:flex-start;
+
+    color:#CBD5E1;
+}
+
+.footer-widget ul li i{
+
+    color:#06B6D4;
+
+    margin-top:4px;
+}
+
+
+
+.footer-widget a{
+
+    color:#CBD5E1;
+
+    text-decoration:none;
+
+    transition:.3s;
+}
+
+.footer-widget a:hover{
+
+    color:#3B82F6;
+
+    padding-left:6px;
+}
+
+
+
+.social-links{
+
+    display:flex;
+
+    gap:15px;
+}
+
+.social-links a{
+
+    width:45px;
+
+    height:45px;
+
+    background:#1E293B;
+
+    border-radius:50%;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    color:#fff;
+
+    transition:.3s;
+}
+
+
+
+.newsletter{
+
+    display:flex;
+
+    margin-top:20px;
+}
+
+.newsletter input{
+
+    width:100%;
+
+    height:52px;
+
+    border:none;
+
+    outline:none;
+
+    background:#1E293B;
+
+    color:#fff;
+
+    padding:0 18px;
+
+    border-radius:10px 0 0 10px;
+}
+
+.newsletter button{
+
+    border:none;
+
+    background:#3B82F6;
+
+    color:#fff;
+
+    padding:0 22px;
+
+    cursor:pointer;
+
+    border-radius:0 10px 10px 0;
+
+    transition:.3s;
+}
+
+.newsletter button:hover{
+
+    background:#06B6D4;
+}
+
+
+
+.footer-bottom{
+
+    padding-top:30px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    flex-wrap:wrap;
+
+    gap:20px;
+}
+
+.footer-bottom p{
+
+    margin:0;
+}
+
+.footer-menu{
+
+    display:flex;
+
+    gap:30px;
+}
+
+.footer-menu a{
+
+    color:#CBD5E1;
+
+    text-decoration:none;
+
+    transition:.3s;
+}
+
+.footer-menu a:hover{
+
+    color:#3B82F6;
+}
